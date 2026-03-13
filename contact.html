@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resident Evil Contact</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="icon" href="./images/Umbrella_Corporation_logo.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo-text">
+                <a href="index.html" aria-label="Resident Evil Home">
+                    <h1>Resident Evil</h1>
+                </a>
+            </div>
+
+            <nav id="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="characters.html">Characters</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <a class="close" href="#" aria-label="Close Menu">
+                    <i class="fa fa-close" aria-hidden="true"></i>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-introduction">
+            <h2>Fan Response Form</h2>
+            <p>
+                Share your Resident Evil preferences by selecting your favorite game,
+                character, and hardest enemy types.
+            </p>
+        </section>
+
+        <section class="contact-form-section">
+            <form>
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name" required><br>
+
+                    <label for="favorite-game">Favorite Game:</label>
+                    <select id="favorite-game" name="favorite-game">
+                        <option>Resident Evil</option>
+                        <option>Resident Evil 2</option>
+                        <option>Resident Evil 3</option>
+                        <option>Resident Evil 4</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Favorite Protaganist</legend>
+
+                    <input type="radio" id="leon">
+                    <label for="leon">Leon S. Kennedy</label> <br>
+
+                    <input type="radio" id="jill">
+                    <label for="jill">Jill Valentine</label> <br>
+
+                    <input type="radio" id="claire">
+                    <label for="claire">Claire Redfield</label> <br>
+
+                    <input type="radio" id="ethan">
+                    <label for="ethan">Ethan Winters</label> <br>
+
+                    <input type="radio" id="chris">
+                    <label for="chris">Chris Redfield</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Hardest Enemy Types</legend>
+
+                    <input type="checkbox" id="zombies">
+                    <label for="zombies">Zombies</label> <br>
+
+                    <input type="checkbox" id="grunts">
+                    <label for="grunts">Grunts</label> <br>
+
+                    <input type="checkbox" id="tyrants">
+                    <label for="tyrants">Tyrants</label> <br>
+
+                    <input type="checkbox" id="licker">
+                    <label for="licker">Licker</label> <br>
+
+                    <input type="checkbox" id="ganados">
+                    <label for="ganados">Ganados</label> <br>
+
+                    <input type="checkbox" id="zombie-dogs">
+                    <label for="zombie-dogs">Zombie Dogs</label> <br>
+
+                    <input type="checkbox" id="garrador">
+                    <label for="garrador">Garrador</label> <br>
+
+                    <input type="checkbox" id="crimson-heads">
+                    <label for="crimson-heads">Crimson Heads</label> <br>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Comments</legend>
+
+                    <label for="comments">Extra Information:</label>
+                    <textarea id="comments" name="comments" rows="5"></textarea>
+                </fieldset>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+
+            <div class="footer-top">
+                <div class="social">
+                    <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa fa-youtube"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-nav">
+                <div>
+                    <h4>Game Archives</h4>
+                    <ul>
+                        <li><a href="games.html">Main Titles</a></li>
+                        <li><a href="games.html">Remakes</a></li>
+                        <li><a href="games.html">Spin-offs</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Characters</h4>
+                    <ul>
+                        <li><a href="characters.html">Leon Kennedy</a></li>
+                        <li><a href="characters.html">Jill Valentine</a></li>
+                        <li><a href="characters.html">Claire Redfield</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Fan Form</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Resident Evil Fan Page</p>
+                <ul class="legal-links">
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Disclaimer</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>

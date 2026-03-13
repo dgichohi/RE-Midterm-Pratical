@@ -1,0 +1,87 @@
+@import "variables.less";
+@import "nav.less";
+@import "cards.less";
+@import "form.less";
+@import "footer.less";
+
+.hero-banner {
+    padding: 50px 20px;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.hero-image img {
+    width: 350px;
+}
+
+.hero-text {
+    max-width: 500px;
+    align-self: center;
+}
+
+.introduction,
+.games-introduction,
+.characters-introduction,
+.contact-introduction {
+    padding: 15px;
+    text-align: center;
+    background-color: @accent-red;
+}
+
+.introduction p,
+.games-introduction p,
+.characters-introduction p,
+.contact-introduction p {
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+section>h2 {
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        justify-content: space-between;
+        text-align: center;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    #navbar ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #navbar {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background-color: @header-dark;
+        width: 200px;
+        padding: 20px;
+    }
+
+    #navbar:target {
+        display: block;
+    }
+
+    #navbar:target .close {
+        display: block;
+        color: white;
+        margin-top: 10px;
+    }
+
+    .contact-form-section {
+        width: 90%;
+    }
+}

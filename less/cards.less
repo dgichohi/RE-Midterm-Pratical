@@ -1,0 +1,118 @@
+.preview-card {
+    width: 300px;
+    text-align: center;
+    background-color: #0e0d0d;
+    padding-bottom: 15px;
+}
+
+.preview-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: top;
+    display: block;
+}
+
+.preview-card a {
+    text-decoration: none;
+    color: white;
+}
+
+.preview-card:hover {
+    transform: scale(1.03);
+    transition: 0.3s ease;
+}
+
+.featured-games>h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.featured-games {
+    padding: 30px 20px 50px;
+}
+
+.game-card {
+    width: 220px;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.game-card h3 {
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+.game-preview-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.games-introduction p {
+    margin-bottom: 40px;
+}
+
+.games-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.flip-card {
+    width: 220px;
+    height: 320px;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.flip-front,
+.flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+.flip-back {
+    transform: rotateY(180deg);
+}
+
+.characters-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.character-card {
+    width: 240px;
+    padding: 15px;
+    text-align: center;
+}
+
+.character-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: top;
+}

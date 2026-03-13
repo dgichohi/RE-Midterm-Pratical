@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: @bg-dark;
+    color: @text-light;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-header {
+    background-color: @header-dark;
+    padding: 15px 30px;
+}
+
+.logo-text a {
+    text-decoration: none;
+    color: white;
+}
+
+.logo-text h1 {
+    margin: 0;
+}
+
+#navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#navbar a {
+    text-decoration: none;
+    color: white;
+}
+
+#navbar ul li:first-child a {
+    color: #c0392b;
+}
+
+#navbar a:hover {
+    color: @hover-red;
+}
+
+.hamburger {
+    display: none;
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+}
+
+.close {
+    display: none;
+}

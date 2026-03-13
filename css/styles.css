@@ -1,0 +1,330 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: #f5f5f5;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.site-header {
+  background-color: #1a1a1a;
+  padding: 15px 30px;
+}
+.logo-text a {
+  text-decoration: none;
+  color: white;
+}
+.logo-text h1 {
+  margin: 0;
+}
+#navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#navbar a {
+  text-decoration: none;
+  color: white;
+}
+#navbar ul li:first-child a {
+  color: #c0392b;
+}
+#navbar a:hover {
+  color: #ff4d4d;
+}
+.hamburger {
+  display: none;
+  font-size: 24px;
+  color: white;
+  text-decoration: none;
+}
+.close {
+  display: none;
+}
+.preview-card {
+  width: 300px;
+  text-align: center;
+  background-color: #0e0d0d;
+  padding-bottom: 15px;
+}
+.preview-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: top;
+  display: block;
+}
+.preview-card a {
+  text-decoration: none;
+  color: white;
+}
+.preview-card:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease;
+}
+.featured-games > h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+.featured-games {
+  padding: 30px 20px 50px;
+}
+.game-card {
+  width: 220px;
+  text-align: center;
+  padding-bottom: 15px;
+}
+.game-card h3 {
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+.game-preview-container {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.games-introduction p {
+  margin-bottom: 40px;
+}
+.games-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 40px;
+}
+.flip-card {
+  width: 220px;
+  height: 320px;
+  perspective: 1000px;
+}
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+.flip-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.flip-front,
+.flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+}
+.flip-back {
+  transform: rotateY(180deg);
+}
+.characters-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.character-card {
+  width: 240px;
+  padding: 15px;
+  text-align: center;
+}
+.character-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: top;
+}
+.contact-form-section {
+  width: 60%;
+  margin: 40px auto;
+}
+form {
+  background-color: #1a1a1a;
+  padding: 25px;
+  border-radius: 6px;
+}
+fieldset {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #444;
+}
+legend {
+  color: #ff4d4d;
+  font-weight: bold;
+}
+label {
+  display: inline-block;
+  width: 180px;
+  margin-bottom: 10px;
+}
+input[type="text"],
+select,
+textarea {
+  width: 250px;
+  padding: 6px;
+  margin-bottom: 10px;
+}
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+}
+textarea {
+  width: 100%;
+}
+button {
+  width: 150px;
+  padding: 10px;
+  background-color: #7e1d12;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #a5281b;
+}
+.site-footer {
+  background: black;
+  color: white;
+  padding: 40px 20px;
+  margin-top: 100px;
+}
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-top {
+  margin-bottom: 15px;
+}
+.social a {
+  color: white;
+  font-size: 22px;
+  margin-right: 15px;
+  text-decoration: none;
+}
+.social a:hover {
+  color: #ff4d4d;
+}
+.footer-nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-bottom: 25px;
+}
+.footer-nav h4 {
+  margin-bottom: 10px;
+  color: white;
+}
+.footer-nav ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-nav li {
+  margin-bottom: 6px;
+}
+.footer-nav a {
+  color: #bbb;
+  text-decoration: none;
+}
+.footer-nav a:hover {
+  color: #ff4d4d;
+}
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.legal-links {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
+.legal-links a {
+  color: #999;
+  text-decoration: none;
+}
+.legal-links a:hover {
+  color: #ff4d4d;
+}
+.hero-banner {
+  padding: 50px 20px;
+}
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+.hero-image img {
+  width: 350px;
+}
+.hero-text {
+  max-width: 500px;
+  align-self: center;
+}
+.introduction,
+.games-introduction,
+.characters-introduction,
+.contact-introduction {
+  padding: 15px;
+  text-align: center;
+  background-color: #7e1d12;
+}
+.introduction p,
+.games-introduction p,
+.characters-introduction p,
+.contact-introduction p {
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+section > h2 {
+  color: white;
+}
+@media (max-width: 768px) {
+  .hero-content {
+    justify-content: space-between;
+    text-align: center;
+  }
+  .hamburger {
+    display: block;
+  }
+  #navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  #navbar {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background-color: #1a1a1a;
+    width: 200px;
+    padding: 20px;
+  }
+  #navbar:target {
+    display: block;
+  }
+  #navbar:target .close {
+    display: block;
+    color: white;
+    margin-top: 10px;
+  }
+  .contact-form-section {
+    width: 90%;
+  }
+}
